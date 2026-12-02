@@ -1,0 +1,10 @@
+{
+  "description": "Create and customize a reusable default template to streamline setup and keep future projects consistent.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
