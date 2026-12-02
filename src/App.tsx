@@ -40,19 +40,19 @@ const MenuIcon = ({ open }: { open: boolean }) => (
 const features = [
   {
     number: "01",
-    title: "Thoughtful by default",
+    title: "01 Thoughtful by default",
     description:
       "A flexible foundation with every essential already considered, so you can focus on what makes your product unique.",
   },
   {
     number: "02",
-    title: "Built to move quickly",
+    title: "02Built to move quickly",
     description:
       "Responsive layouts, clear hierarchy, and reusable patterns make iteration feel effortless from the very first draft.",
   },
   {
     number: "03",
-    title: "Ready to make yours",
+    title: "03Ready to make yours",
     description:
       "A restrained visual system that is simple to adapt, scale, and evolve as your ideas become something real.",
   },
@@ -137,7 +137,7 @@ export default function App() {
 
           <div className="max-w-md pb-2 lg:ml-auto lg:pb-3">
             <p className="text-lg leading-8 text-[#465147]">
-              We shape bold ideas into clear, useful, and memorable digital
+              Shape bold ideas into clear, useful, and memorable digital
               experiences for ambitious teams.
             </p>
             <a
@@ -303,7 +303,7 @@ export default function App() {
 
       <footer className="border-t border-white/10 bg-[#162217] px-6 py-8 text-white/50 md:px-10 lg:px-16">
         <div className="mx-auto flex max-w-[1312px] flex-col gap-4 text-xs sm:flex-row sm:items-center sm:justify-between">
-          <p>© 2025 North Studio. Built with intention.</p>
+          <p>© 2026 North Studio. Built with intention.</p>
           <div className="flex gap-6">
             <a className="transition hover:text-white" href="#">
               Instagram
